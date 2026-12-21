@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="112" viewBox="0 0 640 112" font-family="ui-rounded,'SF Pro Rounded',Nunito,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><clipPath id="c"><rect width="640" height="112" rx="30"/></clipPath>
+<filter id="b" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="32"/></filter>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity=".46"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="640" height="112" fill="#edf1fd"/><g filter="url(#b)"><circle cx="50" cy="10" r="100" fill="#ffe27a"/><circle cx="600" cy="112" r="120" fill="#ffbc8f"/><circle cx="480" cy="0" r="75" fill="#c8b5ff"/></g></g>
+<rect x="10" y="10" width="620" height="92" rx="22" fill="url(#g)" stroke="#fff" stroke-width="2"/>
+<text x="40" y="52" font-size="25" font-weight="800" fill="#222b4d" text-anchor="start">GitHub</text><text x="40" y="84" font-size="20" font-weight="500" fill="#48537c" text-anchor="start">@NonDarshan</text>
+</svg>

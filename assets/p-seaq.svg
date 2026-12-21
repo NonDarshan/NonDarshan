@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="206" viewBox="0 0 640 206" font-family="ui-rounded,'SF Pro Rounded',Nunito,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><clipPath id="c"><rect width="640" height="206" rx="30"/></clipPath>
+<filter id="b" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="32"/></filter>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity=".46"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="640" height="206" fill="#edf1fd"/><g filter="url(#b)"><circle cx="50" cy="10" r="100" fill="#b4ebd3"/><circle cx="600" cy="206" r="120" fill="#9ed4ff"/><circle cx="480" cy="0" r="75" fill="#9ed4ff"/></g></g>
+<rect x="10" y="10" width="620" height="186" rx="22" fill="url(#g)" stroke="#fff" stroke-width="2"/>
+<text x="40" y="58" font-size="28" font-weight="800" fill="#222b4d" text-anchor="start">2. SeaQ</text><text x="40" y="98" font-size="21" font-weight="500" fill="#48537c" text-anchor="start">My group project for the</text><text x="40" y="128" font-size="21" font-weight="500" fill="#48537c" text-anchor="start">Smart India Hackathon (SIH).</text><text x="40" y="174" font-size="18" font-weight="700" fill="#48537c" text-anchor="start">JavaScript</text><text x="600" y="174" font-size="18" font-weight="700" fill="#48537c" text-anchor="end">Partner: Greninja</text>
+</svg>
