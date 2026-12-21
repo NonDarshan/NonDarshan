@@ -16,7 +16,7 @@
 
 > *"A true builder needs no shortcuts — just steady progress."*
 
-'''json
+```
 {
   "name": "Darshan Vyas",
   "handle": "NonDarshan",
@@ -26,7 +26,7 @@
   "up_next": ["Oracle DB"],
   "interests": ["Android GSIs", "Linux CLI", "Open Source", "Gaming"]
 }
-'''
+```
 - **Currently building:** Foundations in **AI/ML** and **database systems**[span_4](start_span)[span_4](end_span)
 - **Also tinkering with:** Android GSIs, terminal workflows, and open-source tools[span_5](start_span)[span_5](end_span)
 - **Ask me about:** Python, C, Linux basics, or computer vision projects[span_6](start_span)[span_6](end_span)
