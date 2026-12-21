@@ -112,11 +112,14 @@ def stats_card(numbers, langs):
 def live_stats():
     query = """query($u:String!){user(login:$u){followers{totalCount}
       contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{contributionCount}}}}
-      repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){nodes{languages(first:10){edges{size node{name}}}}}}}}"""
+      repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){nodes{languages(first:10){edges{size node{name}}}}}}}"""
     req = urllib.request.Request("https://api.github.com/graphql",
                                  json.dumps({"query": query, "variables": {"u": USER}}).encode(),
                                  {"Authorization": "bearer " + os.environ["GITHUB_TOKEN"]})
-    user = json.load(urllib.request.urlopen(req, timeout=30))["data"]["user"]
+    reply = json.load(urllib.request.urlopen(req, timeout=30))
+    if not reply.get("data"):
+        sys.exit(f"GitHub did not return data: {reply.get('errors')}")
+    user = reply["data"]["user"]
     cal = user["contributionsCollection"]["contributionCalendar"]
     days = [d["contributionCount"] for w in cal["weeks"] for d in w["contributionDays"]]
     best = run = 0
