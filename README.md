@@ -1,100 +1,105 @@
-<!-- Banner: Bleach TYBW crimson-to-black Reiatsu header -->
+<!-- Banner: Bleach TYBW stark black, crimson & ember header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:991b1b,100:ff4500&height=120&section=header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:040404,55:7f1d1d,100:ff5a1f&height=135&section=header" width="100%" />
 
-  <!-- Curly / smooth script name -->
+  <!-- Curly script name -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=52&duration=1&pause=999999&color=FF6B35&center=true&vCenter=true&repeat=false&width=600&height=80&lines=Darshan+Vyas" alt="Darshan Vyas" />
+    <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=54&duration=1&pause=999999&color=F8FAFC&center=true&vCenter=true&repeat=false&width=620&height=82&lines=Darshan+Vyas" alt="Darshan Vyas" />
   </a>
 
-  <!-- Subtitle -->
-  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=15&duration=1&pause=999999&color=F8FAFC&center=true&vCenter=true&repeat=false&width=600&height=30&lines=SUBSTITUTE+SOUL+REAPER+%E2%80%A2+AIML+BUILDER+%E2%80%A2+GAMER" alt="Subtitle" />
+  <!-- Role line -->
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=14&duration=1&pause=999999&color=FF5A1F&center=true&vCenter=true&repeat=false&width=620&height=28&lines=B.Tech+CSE+(AIML)+Student+%7C+AI%2FML+%26+Systems" alt="Role" />
 
-  <!-- Typing tagline -->
+  <!-- Animated tagline (slide/fade style) -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=17&duration=3000&pause=1000&color=FF6B35&center=true&vCenter=true&width=640&lines=Bankai%3A+Forging+models+from+pure+Reiatsu.;Third-year+B.Tech+CSE+(AIML)+%40+GHRCEM%2C+Pune.;Mastering+AI%2FML%2C+Databases+%26+Systems.;Shatter+fate.+Write+clean+code." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=2600&pause=900&color=E2E8F0&center=true&vCenter=true&width=660&lines=Building+practical+AI%2FML+and+data+projects.;Third-year+CSE+(AIML)+at+GHRCEM%2C+Pune.;Learning+SQL%2C+databases%2C+and+Linux+workflows.;Clean+code%2C+steady+iterations." alt="Tagline" />
   </a>
+
+  <br /><br />
+
+  <!-- Animated pulse divider -->
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:040404,50:dc2626,100:040404&height=3" width="85%" />
 
   <br />
 
-  <!-- Quick Links / Social Badges -->
+  <!-- Links -->
   <a href="https://www.linkedin.com/in/darshan-v-vyas/">
-    <img src="https://img.shields.io/badge/LinkedIn-050505?style=for-the-badge&logo=linkedin&logoColor=ff6b35&labelColor=991b1b" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-040404?style=for-the-badge&logo=linkedin&logoColor=f8fafc&labelColor=7f1d1d" alt="LinkedIn" />
   </a>
   <a href="mailto:vyasdarshan@icloud.com">
-    <img src="https://img.shields.io/badge/Email-vyasdarshan%40icloud.com-050505?style=for-the-badge&logo=icloud&logoColor=ff6b35&labelColor=991b1b" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-vyasdarshan%40icloud.com-040404?style=for-the-badge&logo=icloud&logoColor=f8fafc&labelColor=7f1d1d" alt="Email" />
   </a>
   <a href="https://github.com/NonDarshan">
-    <img src="https://img.shields.io/github/followers/NonDarshan?label=Squad&style=for-the-badge&color=050505&labelColor=991b1b&logo=github&logoColor=ff6b35" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/NonDarshan?label=Followers&style=for-the-badge&color=040404&labelColor=7f1d1d&logo=github&logoColor=f8fafc" alt="GitHub Followers" />
   </a>
 </div>
 
 ---
 
-### 🩸 Soul Society Dossier (About Me)
+### About Me
 
-> *"Shatter fate. Every bug cut down sharpens the blade."*
-
-- **Division:** Third-year B.Tech CSE (**AIML**) student at **G.H. Raisoni College of Engineering and Management, Pune**
-- **Current Arc:** Training foundations in **Artificial Intelligence & Machine Learning** and **Databases**
-- **Side Missions:** Tinkering with Android GSIs, terminal workflows, and open-source tools
-- **Hell Butterfly (Contact):** [vyasdarshan@icloud.com](mailto:vyasdarshan@icloud.com) · [LinkedIn](https://www.linkedin.com/in/darshan-v-vyas/)
+- **Education:** Third-year B.Tech CSE (**AIML**) student at **G.H. Raisoni College of Engineering and Management, Pune**[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)
+- **Focus:** Building foundations in **AI/ML** and **databases**
+- **Also into:** Android GSIs, CLI/terminal setups, and open-source experiments[span_2](start_span)[span_2](end_span)
+- **Contact:** [vyasdarshan@icloud.com](mailto:vyasdarshan@icloud.com) · [LinkedIn](https://www.linkedin.com/in/darshan-v-vyas/)
 
 ---
 
-### ⚡ Zanpakuto & Arsenal (Tech Stack & Skills)
+### Tech Stack
 
-#### Shikai (Core Languages)
-![Python](https://img.shields.io/badge/Python-050505?style=for-the-badge&logo=python&logoColor=ff6b35&labelColor=1a0505)
-![C](https://img.shields.io/badge/C-050505?style=for-the-badge&logo=c&logoColor=ff6b35&labelColor=1a0505)
-![HTML5](https://img.shields.io/badge/HTML5-050505?style=for-the-badge&logo=html5&logoColor=ff6b35&labelColor=1a0505)
-![CSS3](https://img.shields.io/badge/CSS3-050505?style=for-the-badge&logo=css3&logoColor=ff6b35&labelColor=1a0505)
+**Languages**
+![Python](https://img.shields.io/badge/Python-040404?style=flat-square&logo=python&logoColor=f8fafc&labelColor=18181b)
+![C](https://img.shields.io/badge/C-040404?style=flat-square&logo=c&logoColor=f8fafc&labelColor=18181b)
+![HTML5](https://img.shields.io/badge/HTML5-040404?style=flat-square&logo=html5&logoColor=f8fafc&labelColor=18181b)
+![CSS3](https://img.shields.io/badge/CSS3-040404?style=flat-square&logo=css3&logoColor=f8fafc&labelColor=18181b)
 
-#### Kido & Gear (Tools)
-![Git](https://img.shields.io/badge/Git-050505?style=for-the-badge&logo=git&logoColor=ff6b35&labelColor=1a0505)
-![GitHub](https://img.shields.io/badge/GitHub-050505?style=for-the-badge&logo=github&logoColor=ff6b35&labelColor=1a0505)
-![VS Code](https://img.shields.io/badge/VS%20Code-050505?style=for-the-badge&logo=visualstudiocode&logoColor=ff6b35&labelColor=1a0505)
-![Linux](https://img.shields.io/badge/Linux%20%2F%20Terminal-050505?style=for-the-badge&logo=linux&logoColor=ff6b35&labelColor=1a0505)
-![AWS](https://img.shields.io/badge/AWS%20(Basic)-050505?style=for-the-badge&logo=amazonwebservices&logoColor=ff6b35&labelColor=1a0505)
+**Tools & Cloud**
+![Git](https://img.shields.io/badge/Git-040404?style=flat-square&logo=git&logoColor=f8fafc&labelColor=18181b)
+![GitHub](https://img.shields.io/badge/GitHub-040404?style=flat-square&logo=github&logoColor=f8fafc&labelColor=18181b)
+![VS Code](https://img.shields.io/badge/VS%20Code-040404?style=flat-square&logo=visualstudiocode&logoColor=f8fafc&labelColor=18181b)
+![Linux](https://img.shields.io/badge/Linux-040404?style=flat-square&logo=linux&logoColor=f8fafc&labelColor=18181b)
+![AWS](https://img.shields.io/badge/AWS%20(Basic)-040404?style=flat-square&logo=amazonwebservices&logoColor=f8fafc&labelColor=18181b)
 
-#### Bankai in Progress (Currently Learning)
-![AI/ML](https://img.shields.io/badge/AI%20%2F%20ML-Training-991b1b?style=for-the-badge&logo=pytorch&logoColor=ff6b35)
-![SQL](https://img.shields.io/badge/SQL-Training-991b1b?style=for-the-badge&logo=mysql&logoColor=ff6b35)
-![Oracle](https://img.shields.io/badge/Oracle%20DB-Up%20Next-2b0909?style=for-the-badge&logo=oracle&logoColor=ff6b35)
+**Currently Learning**
+![AI/ML](https://img.shields.io/badge/AI%20%2F%20ML-In%20Progress-7f1d1d?style=flat-square&logo=pytorch&logoColor=f8fafc)
+![SQL](https://img.shields.io/badge/SQL-In%20Progress-7f1d1d?style=flat-square&logo=mysql&logoColor=f8fafc)
+![Oracle](https://img.shields.io/badge/Oracle%20DB-Planned-27272a?style=flat-square&logo=oracle&logoColor=e4e4e7)
 
 ---
 
-### 🔥 Chronicle of Battles (Featured Projects)
+### Featured Projects
 
-| Mission / Repo | Tech | Description |
+| Project | Stack | Summary |
 | :--- | :--- | :--- |
-| [**VisionSign**](https://github.com/NonDarshan/VisionSign) | `Python` | Computer vision / sign language project — turning gestures into meaning. |
-| [**Seaq-test**](https://github.com/NonDarshan/Seaq-test) | `JavaScript` | Smart India Hackathon (SIH) group project. |
-| [**FitsBit**](https://github.com/NonDarshan/FitsBit) | `HTML` | Web-based project under the NonDarshan banner. |
-| [**ProjectInfinity-X_gsi**](https://github.com/NonDarshan/ProjectInfinity-X_gsi) | `Android / GSI` | Unofficial Infinity-X GSI build repository by NonDarshan. |
+| [**VisionSign**](https://github.com/NonDarshan/VisionSign) | `Python` | Sign language / computer vision project[span_3](start_span)[span_3](end_span). |
+| [**Seaq-test**](https://github.com/NonDarshan/Seaq-test) | `JavaScript` | Smart India Hackathon (SIH) team project[span_4](start_span)[span_4](end_span). |
+| [**FitsBit**](https://github.com/NonDarshan/FitsBit) | `HTML` | Web project under `NonDarshan`[span_5](start_span)[span_5](end_span). |
+| [**ProjectInfinity-X_gsi**](https://github.com/NonDarshan/ProjectInfinity-X_gsi) | `Android / GSI` | Unofficial Infinity-X GSI build repo[span_6](start_span)[span_6](end_span). |
 
 ---
 
-### 🗡️ Reiatsu Output (Live Stats)
+### GitHub Activity
 
 <div align="center">
-  <!-- Top Languages Card -->
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NonDarshan&layout=compact&hide_border=false&border_color=991b1b&bg_color=050505&title_color=ff6b35&text_color=f8fafc" alt="Top Languages" />
+  <!-- Animated GitHub Contribution Snake (falls back cleanly if unavailable) -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 
   <br /><br />
 
-  <!-- Streak Stats -->
-  <img height="175" src="https://streak-stats.demolab.com?user=NonDarshan&theme=dark&background=050505&border=991B1B&stroke=991B1B&ring=FF4500&fire=FF6B35&currStreakNum=FF6B35&sideNums=F8FAFC&currStreakLabel=FF6B35&sideLabels=F8FAFC&dates=94A3B8" alt="GitHub Streak" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NonDarshan&layout=donut&hide_border=false&border_color=7f1d1d&bg_color=040404&title_color=f8fafc&text_color=e2e8f0" alt="Top Languages" />
+  <img height="175" src="https://streak-stats.demolab.com?user=NonDarshan&theme=dark&background=040404&border=7F1D1D&stroke=7F1D1D&ring=DC2626&fire=FF5A1F&currStreakNum=F8FAFC&sideNums=E2E8F0&currStreakLabel=FF5A1F&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Streak" />
 
   <br /><br />
 
-  <!-- Profile Views Counter -->
-  <img src="https://komarev.com/ghpvc/?username=NonDarshan&color=991b1b&style=for-the-badge&label=SOUL+REAPERS+VISITED" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=NonDarshan&color=7f1d1d&style=flat-square&label=Profile%20Views" alt="Profile Views" />
 </div>
 
 ---
 
-<!-- Footer Wave -->
+<!-- Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4500,50:991b1b,100:050505&height=90&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:ff5a1f,45:7f1d1d,100:040404&height=85&section=footer" width="100%" />
 </div>
