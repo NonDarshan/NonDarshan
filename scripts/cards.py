@@ -2,7 +2,7 @@
 python3 scripts/cards.py        -> every card
 python3 scripts/cards.py stats  -> only the GitHub stats card, with live numbers
 """
-import base64, json, os, sys, urllib.request
+import json, os, sys, urllib.request
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -51,7 +51,7 @@ def static_cards():
          + equalizer(502, 112))
 
     for name, title, colors in [
-        ("h-now", "Now playing", (MINT, SKY, LILAC)), ("h-party", "My party", (YELLOW, PEACH, SKY)),
+        ("h-party", "My party", (YELLOW, PEACH, SKY)),
         ("h-profile", "Trainer profile", (SKY, LILAC, MINT)), ("h-tracks", "Project tracklist", (LILAC, PEACH, YELLOW)),
         ("h-moves", "Moves I know", (PEACH, YELLOW, MINT)), ("h-stats", "Trainer stats", (SKY, MINT, YELLOW)),
         ("h-trade", "Trade with me", (LILAC, SKY, PEACH))]:
@@ -92,13 +92,6 @@ def static_cards():
         ("c-github", "GitHub", "@NonDarshan", (YELLOW, PEACH, LILAC))]:
         card(name, 112, text(40, 52, title, 25, 800, INK) + text(40, 84, value, 20), colors)
 
-    code = base64.b64encode((OUT / "code.png").read_bytes()).decode()
-    card("spotify-code", 208, text(320, 50, "Scan to find me on Spotify", 21, 700, INK, "middle")
-         + '<clipPath id="r"><rect x="32" y="68" width="576" height="117" rx="18"/></clipPath>'
-         + f'<image x="32" y="68" width="576" height="117" clip-path="url(#r)" href="data:image/png;base64,{code}"/>', (MINT, LILAC, SKY))
-
-    card("now-playing", 200, text(320, 92, "My current song will show up here", 24, 800, INK, "middle")
-         + text(320, 130, "Tap to open my Spotify for now", 20, 500, SOFT, "middle"), (MINT, SKY, LILAC))
     card("footer", 100, text(320, 57, "Build clean, keep learning.", 22, 700, INK, "middle"), (PEACH, SKY, YELLOW))
 
 

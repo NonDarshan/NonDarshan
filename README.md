@@ -1,12 +1,5 @@
 <p align="center"><img src="assets/header.svg" width="640" alt="Darshan Vyas. AIML student, builder, gamer. I have no enemies, only bugs to fix."></p>
 
-<p align="center"><img src="assets/h-now.svg" width="640" alt="Now playing"></p>
-
-<!-- After Spotify setup, change the next line. See SETUP.md, step 3. -->
-<p align="center"><a href="https://open.spotify.com/user/31bla26ubpflmvbqqhc3lzqzsvue"><img src="assets/now-playing.svg" width="640" alt="What I am listening to on Spotify"></a></p>
-
-<p align="center"><a href="https://open.spotify.com/user/31bla26ubpflmvbqqhc3lzqzsvue"><img src="assets/spotify-code.svg" width="640" alt="My Spotify code"></a></p>
-
 <p align="center"><img src="assets/h-party.svg" width="640" alt="My party"></p>
 
 <p align="center">
