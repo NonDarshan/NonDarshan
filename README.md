@@ -1,6 +1,14 @@
 <!-- Banner: Dark crimson & gold minimalist header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:6b1111,100:b91c1c&height=180&section=header&text=DARSHAN%20VYAS&fontSize=42&fontColor=f5d08a&animation=fadeIn&fontAlignY=38&desc=AIML%20Student%20%E2%80%A2%20Builder%20%E2%80%A2%20Gamer&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:6b1111,100:b91c1c&height=120&section=header" width="100%" />
+
+  <!-- Curly / smooth script name -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=52&duration=1&pause=999999&color=F5D08A&center=true&vCenter=true&repeat=false&width=600&height=80&lines=Darshan+Vyas" alt="Darshan Vyas" />
+  </a>
+
+  <!-- Subtitle -->
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=15&duration=1&pause=999999&color=E8C374&center=true&vCenter=true&repeat=false&width=600&height=30&lines=AIML+Student+%E2%80%A2+Builder+%E2%80%A2+Gamer" alt="Subtitle" />
 
   <!-- Typing tagline -->
   <a href="https://git.io/typing-svg">
