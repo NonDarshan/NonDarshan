@@ -12,7 +12,7 @@
 
 ---
 
-### `darshan@dev:~$ whoami` • About Me
+### 'darshan@dev:~$ whoami' • About Me
 
 > *"A true builder needs no shortcuts — just steady progress."*
 
