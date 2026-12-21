@@ -1,24 +1,11 @@
-<!-- Banner: Bleach TYBW stark black, crimson & ember header -->
+<!-- Banner: Text centered inside the banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:040404,55:7f1d1d,100:ff5a1f&height=135&section=header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:040404,55:7f1d1d,100:ff5a1f&height=200&section=header&text=Darshan%20Vyas&fontSize=56&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20(AIML)%20Student%20%7C%20AI%2FML%20%26%20Systems&descAlignY=62&descSize=16" width="100%" />
 
-  <!-- Curly script name -->
+  <!-- Animated tagline -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=54&duration=1&pause=999999&color=F8FAFC&center=true&vCenter=true&repeat=false&width=620&height=82&lines=Darshan+Vyas" alt="Darshan Vyas" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=15&duration=2600&pause=900&color=FF5A1F&center=true&vCenter=true&width=640&lines=Building+practical+AI%2FML+and+data+projects.;Third-year+CSE+(AIML)+at+GHRCEM%2C+Pune.;Learning+SQL%2C+databases%2C+and+Linux+workflows." alt="Tagline" />
   </a>
-
-  <!-- Role line -->
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=14&duration=1&pause=999999&color=FF5A1F&center=true&vCenter=true&repeat=false&width=620&height=28&lines=B.Tech+CSE+(AIML)+Student+%7C+AI%2FML+%26+Systems" alt="Role" />
-
-  <!-- Animated tagline (slide/fade style) -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=2600&pause=900&color=E2E8F0&center=true&vCenter=true&width=660&lines=Building+practical+AI%2FML+and+data+projects.;Third-year+CSE+(AIML)+at+GHRCEM%2C+Pune.;Learning+SQL%2C+databases%2C+and+Linux+workflows.;Clean+code%2C+steady+iterations." alt="Tagline" />
-  </a>
-
-  <br /><br />
-
-  <!-- Animated pulse divider -->
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:040404,50:dc2626,100:040404&height=3" width="85%" />
 
   <br />
 
@@ -38,9 +25,9 @@
 
 ### About Me
 
-- **Education:** Third-year B.Tech CSE (**AIML**) student at **G.H. Raisoni College of Engineering and Management, Pune**[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)
+- **Education:** Third-year B.Tech CSE (**AIML**) student at **G.H. Raisoni College of Engineering and Management, Pune**
 - **Focus:** Building foundations in **AI/ML** and **databases**
-- **Also into:** Android GSIs, CLI/terminal setups, and open-source experiments[span_2](start_span)[span_2](end_span)
+- **Also into:** Android GSIs, CLI/terminal setups, and open-source experiments
 - **Contact:** [vyasdarshan@icloud.com](mailto:vyasdarshan@icloud.com) · [LinkedIn](https://www.linkedin.com/in/darshan-v-vyas/)
 
 ---
@@ -71,24 +58,16 @@
 
 | Project | Stack | Summary |
 | :--- | :--- | :--- |
-| [**VisionSign**](https://github.com/NonDarshan/VisionSign) | `Python` | Sign language / computer vision project[span_3](start_span)[span_3](end_span). |
-| [**Seaq-test**](https://github.com/NonDarshan/Seaq-test) | `JavaScript` | Smart India Hackathon (SIH) team project[span_4](start_span)[span_4](end_span). |
-| [**FitsBit**](https://github.com/NonDarshan/FitsBit) | `HTML` | Web project under `NonDarshan`[span_5](start_span)[span_5](end_span). |
-| [**ProjectInfinity-X_gsi**](https://github.com/NonDarshan/ProjectInfinity-X_gsi) | `Android / GSI` | Unofficial Infinity-X GSI build repo[span_6](start_span)[span_6](end_span). |
+| [**VisionSign**](https://github.com/NonDarshan/VisionSign) | `Python` | Sign language / computer vision project. |
+| [**Seaq-test**](https://github.com/NonDarshan/Seaq-test) | `JavaScript` | Smart India Hackathon (SIH) team project. |
+| [**FitsBit**](https://github.com/NonDarshan/FitsBit) | `HTML` | Web project under `NonDarshan`. |
+| [**ProjectInfinity-X_gsi**](https://github.com/NonDarshan/ProjectInfinity-X_gsi) | `Android / GSI` | Unofficial Infinity-X GSI build repo. |
 
 ---
 
 ### GitHub Activity
 
 <div align="center">
-  <!-- Animated GitHub Contribution Snake (falls back cleanly if unavailable) -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-
-  <br /><br />
-
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NonDarshan&layout=donut&hide_border=false&border_color=7f1d1d&bg_color=040404&title_color=f8fafc&text_color=e2e8f0" alt="Top Languages" />
   <img height="175" src="https://streak-stats.demolab.com?user=NonDarshan&theme=dark&background=040404&border=7F1D1D&stroke=7F1D1D&ring=DC2626&fire=FF5A1F&currStreakNum=F8FAFC&sideNums=E2E8F0&currStreakLabel=FF5A1F&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Streak" />
 
@@ -101,5 +80,5 @@
 
 <!-- Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:ff5a1f,45:7f1d1d,100:040404&height=85&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff5a1f,45:7f1d1d,100:040404&height=90&section=footer" width="100%" />
 </div>
