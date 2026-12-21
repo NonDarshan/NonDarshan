@@ -77,23 +77,18 @@
 ### 📊 Honor & Progress (Live Stats)
 
 <div align="center">
-  <!-- Profile Summary Stats (alternative to github-readme-stats) -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NonDarshan&theme=github_dark" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NonDarshan&theme=github_dark&utcOffset=5.5" alt="Productive Time" />
-
-  <br /><br />
-
-  <!-- Top Languages Card (working) -->
+  <!-- Top Languages Card -->
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NonDarshan&layout=compact&hide_border=false&border_color=6b1111&bg_color=0d0d0d&title_color=f5d08a&text_color=e5e5e5" alt="Top Languages" />
 
-  <!-- Streak Stats (working) -->
+  <!-- Streak Stats -->
   <img height="175" src="https://streak-stats.demolab.com?user=NonDarshan&theme=dark&background=0D0D0D&border=6B1111&stroke=6B1111&ring=B91C1C&fire=F5D08A&currStreakNum=F5D08A&sideNums=E5E5E5&currStreakLabel=F5D08A&sideLabels=E5E5E5&dates=A3A3A3" alt="GitHub Streak" />
 
   <br /><br />
 
-  <!-- Trophies (replaces broken activity graph) -->
-  <img src="https://github-profile-trophy.vercel.app/?username=NonDarshan&theme=onedark&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+  <!-- Profile Views Counter -->
+  <img src="https://komarev.com/ghpvc/?username=NonDarshan&color=b91c1c&style=for-the-badge&label=TRAIL+VISITORS" alt="Profile Views" />
 </div>
+
 
 
 ---
